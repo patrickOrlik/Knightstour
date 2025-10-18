@@ -1,0 +1,19 @@
+var NAVTREEINDEX0 =
+{
+"_knightstour_8h.html":[0,0,0,0,0],
+"_knightstour_8h.html#a70ed59adcb4159ac551058053e649640":[0,0,0,0,0,0],
+"_knightstour_8h.html#a87016186921bac247211a26c605cc0a8":[0,0,0,0,0,1],
+"_knightstour_8h.html#a941a510528e9b604167ee1d4da513cb9":[0,0,0,0,0,4],
+"_knightstour_8h.html#acf2ca3eb5935c20f096632d9899c9c7b":[0,0,0,0,0,3],
+"_knightstour_8h.html#acfe1ab11c345809d599cf34955d0f96e":[0,0,0,0,0,2],
+"_knightstour_8h_source.html":[0,0,0,0,0],
+"dir_652bc404af0d6b07e03276b52a81f8e1.html":[0,0,0],
+"dir_dfc7b1006ebbaf73411cb524c0f33a19.html":[0,0,0,0],
+"files.html":[0,0],
+"globals.html":[0,1,0],
+"globals_defs.html":[0,1,3],
+"globals_func.html":[0,1,1],
+"globals_type.html":[0,1,2],
+"index.html":[],
+"pages.html":[]
+};
